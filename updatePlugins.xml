@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <plugin id="dev.hop.pycharm" url="https://raw.githubusercontent.com/TheYz/hop-ide-feed/main/hop.zip" version="0.3.0">
+    <idea-version since-build="243" until-build="273.*"/>
+  </plugin>
+</plugins>
